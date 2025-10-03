@@ -1,16 +1,15 @@
 <?php
 $servername = "localhost";
-$username = "root";
-$password = "";
-$db = "tiendasoto";
+$username   = "root";   // tu usuario de MySQL
+$password   = "";       // tu contraseña de MySQL
+$dbname     = "tiendasoto";
 
-// Create connection
-$conn = new mysqli($servername, $username, $password,$db);
+// Crear conexión
+$conn = new mysqli($servername, $username, $password, $dbname);
 
-// Check connection
+// Verificar conexión
 if ($conn->connect_error) {
-  die("Connection fallida: " . $conn->connect_error);
+    die("Error de conexión: " . $conn->connect_error);
 }
-echo "Conexion Exitosa a tiendasoto";
+echo "Conexión exitosa";
 ?>
-
